@@ -1,0 +1,71 @@
+.hoveraccount:hover{
+    background: "red";
+}
+.topheader{
+    min-width: 100%;
+    position: sticky;
+    padding:10px;
+    display: flex;
+    justify-content:space-between;
+    border:1px solid #27272a;
+    height: fit-content;
+}
+.navbar{
+    padding: 15px;
+    padding-left: 0px;
+    padding-right: 13px;
+    display: flex;
+    justify-content: space-between;
+    gap:10px;
+    flex-direction: column;
+    min-width: fit-content;
+    width: 15%;
+    align-items: flex-start;
+    border:1px solid #27272a;
+
+}
+.navchild{
+    min-width: 100%;
+    padding: 8px;
+
+}
+
+.btnmob{
+    display: none;
+}
+.prompt{
+    color:red;
+    text-transform: lowercase;
+}
+.userprompt{
+    color:greenyellow;
+}
+.mainwindow{
+    min-width:80%;
+}
+@media (max-width:640px) {
+    .btnmob{
+        display: block;
+    }
+    .navbar{
+        display: none;
+    }
+    .mainwindow{
+        display: flex;
+        min-width: 95%;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .mobver{
+        justify-content: center;
+    }
+    .pagewindow{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .mtablecontainer{
+        min-width: 100vw!important;
+    }
+
+}
