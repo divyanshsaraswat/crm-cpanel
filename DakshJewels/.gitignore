@@ -1,0 +1,56 @@
+## Ignore Visual Studio temporary files, build results, and
+## user-specific files
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+*.log
+
+# Uncomment if using ASP.NET
+# project.lock.json
+# project.fragment.lock.json
+
+# Visual Studio cache folders
+.vs/
+.vscode/
+Generated\ Files/
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Microsoft Office temp files
+~$*
+
+# NuGet packages
+*.nupkg
+packages/
+*.snupkg
+*.nuspec
+
+# dotnet CLI
+.project.lock.json
+artifacts/
+
+# Rider / JetBrains IDEs
+.idea/
+
+# User secrets
+secrets.json
+
+# Visual Studio Code settings
+.history/
+.vscode/
+*.code-workspace
+
+# Others
+_ReSharper*/
+*.DotSettings.user
